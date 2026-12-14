@@ -1,0 +1,1 @@
+import {JsonConfigManager} from '@diamond/core';import config from '../../../config/default.json';import {MotionFactory} from '../../infra/factories/motion/motion.factory';export const makeMotion=()=>new MotionFactory(new JsonConfigManager(config)).make();

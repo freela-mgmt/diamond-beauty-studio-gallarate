@@ -1,0 +1,5 @@
+# Section media review
+
+Direct desktop1440×1000 and mobile390×844 review completed; screenshots under research/diamond-beauty-studio-gallarate/review. Initial asymmetrical photo grid matches reference positions; shifted spring arrangement retained. Independent manicure photo fits left328px row; eye macro fits narrow column. Brand/intro overlap corrected by matching14px desktop wordmark and adjusting copy baseline. Fixed contact links receive black backing for reliable contrast over photos. Mobile intro gap reduced to prevent copy touching lower image.
+
+Catalogue review found illustrative hands used for Piedi; replaced with licensed Andrea Mosti17056221 close-up pedicure, directly inspected, preserving340px crop. No treatment claims drawn from stock. Own videos checked via decoded frames and actual official native playback: all three play720×1280 in desktop/mobile with progressing time. Work button previews remain expressly illustrative. Downloaded business files not redistributed. Footer direct contact/no invented shop interior. No broken images or horizontal overflow in initial browser review; latest targeted screenshots pending after corrections.

@@ -1,0 +1,10 @@
+{
+  "name": "@diamond/design-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./index.tsx",
+  "dependencies": {
+    "react": "^19.2.0"
+  }
+}

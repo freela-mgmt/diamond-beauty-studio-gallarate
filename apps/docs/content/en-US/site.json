@@ -1,0 +1,26 @@
+{
+  "title": "Diamond Beauty Studio — preview documentation",
+  "description": "T0 static catalogue and contact preview. No booking backend or data collection.",
+  "sections": [
+    {
+      "title": "Content and sources",
+      "text": "Primary Instagram biography, twenty price items published on 17 September 2026, and three actual native Instagram videos. Historical directory rating excluded from marketing copy. No unverified hours, personnel or credentials."
+    },
+    {
+      "title": "Architecture",
+      "text": "Build-time CMS port, JSON adapter and ContentFactory. ConfigManager providers json/env; infra.cms.provider=json; locale it-IT for web and en-US for docs. Native browser motion uses an isolated configurable adapter, no external motion SDK."
+    },
+    {
+      "title": "Visual system",
+      "text": "ALICE Hair & Art independently measured geometry and interactions. UI/UX Pro Max owns the black palette, Archivo headings and Space Grotesk body. Licensed illustrative Pexels photography; no reference media copied."
+    },
+    {
+      "title": "Preview limitations",
+      "text": "Noindex independent demonstration. External WhatsApp contact does not guarantee appointments. Prices retain source date and confirmation condition. Public WhatsApp catalogue could not be resolved due to unsupported browser response. Own downloaded media remain research-only; native official embeds preserve source delivery."
+    },
+    {
+      "title": "Verification",
+      "text": "Static web/docs build, direct responsive and motion/media review and Lighthouse. Automated suites, lint, coverage and Storybook disabled by default."
+    }
+  ]
+}

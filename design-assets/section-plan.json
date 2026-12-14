@@ -1,0 +1,822 @@
+{
+  "segment": "clinica-de-estetica",
+  "recipe": {
+    "id": "clinica-de-estetica",
+    "name": "Clínica de estética",
+    "category": "Beleza e bem-estar",
+    "family": "health",
+    "offer_hint": "avaliação e procedimentos estéticos confirmados",
+    "decision_axes": "procedimentos, indicação e cuidados apresentados pela equipe",
+    "media_brief": "ambiente e atendimento autorizados, sem promessas de resultado",
+    "notes": [
+      "Categorias e ofertas citadas são pistas do segmento, a confirmar no briefing da empresa.",
+      "As versões propõem combinações de seções; não são layouts completos nem regras já ativadas no fluxo.",
+      "Conteúdo clínico/profissional precisa de revisão do responsável; evitar promessas de resultado e uso não autorizado de pacientes/depoimentos."
+    ],
+    "versions": [
+      {
+        "id": "v1",
+        "name": "Acolhimento e equipe",
+        "strategy": "visual",
+        "objective": "Apresentação visual marcante; conduzir da oferta à descoberta e ao contato.",
+        "suggested_when": "Há mídia nítida e autorizada que representa bem a oferta; a primeira impressão visual ajuda a decisão.",
+        "main_cta": {
+          "label": "Solicitar avaliação",
+          "target": "Vincular a um destino confirmado de agendamento, pedido, catálogo ou contato; nunca inventar uma URL."
+        },
+        "sections": [
+          {
+            "id": "hero",
+            "type": "hero",
+            "title": "Hero / abertura",
+            "requirement": "required",
+            "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+            "purpose": "Criar abertura editorial ampla para clínica de estética, com retrato ou ambiente real autorizado e proposta objetiva de avaliação e procedimentos estéticos confirmados. A mídia ocupa a área de abertura, com espaço reservado para leitura e CTA “Solicitar avaliação”. Priorizar credibilidade e orientação, sem encenar clientes/pacientes nem prometer resultados.",
+            "layout": "fullscreen-editorial-portrait",
+            "content_requirements": [
+              "proposta central confirmada",
+              "CTA com destino real",
+              "mídia adequada ao enquadramento e com origem/licença registrada"
+            ],
+            "composition_prompt": "Criar abertura editorial ampla para clínica de estética, com retrato ou ambiente real autorizado e proposta objetiva de avaliação e procedimentos estéticos confirmados. A mídia ocupa a área de abertura, com espaço reservado para leitura e CTA “Solicitar avaliação”. Priorizar credibilidade e orientação, sem encenar clientes/pacientes nem prometer resultados.",
+            "motion": {
+              "pattern": "single-image-reveal",
+              "purpose": "Revelar uma única vez a imagem com opacidade e deslocamento de até 8px em 240ms; título e CTA permanecem visíveis.",
+              "prompt": "Revelar uma única vez a imagem com opacidade e deslocamento de até 8px em 240ms; título e CTA permanecem visíveis. Não criar loop decorativo.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 240,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Retratos de stock não podem representar profissionais reais da empresa; escolher imagem contextual ilustrativa e não inventar equipe.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Hero / abertura. Criar abertura editorial ampla para clínica de estética, com retrato ou ambiente real autorizado e proposta objetiva de avaliação e procedimentos estéticos confirmados. A mídia ocupa a área de abertura, com espaço reservado para leitura e CTA “Solicitar avaliação”. Priorizar credibilidade e orientação, sem encenar clientes/pacientes nem prometer resultados. Movimento: Revelar uma única vez a imagem com opacidade e deslocamento de até 8px em 240ms; título e CTA permanecem visíveis. Não criar loop decorativo. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Retratos de stock não podem representar profissionais reais da empresa; escolher imagem contextual ilustrativa e não inventar equipe.",
+            "order": 1,
+            "review_id": "clinica-de-estetica/v1/hero"
+          },
+          {
+            "id": "services",
+            "type": "services",
+            "title": "Serviços",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Usar painéis com mídia pertinente e títulos curtos, conduzindo à oferta detalhada. Contexto do segmento: avaliação e procedimentos estéticos confirmados.",
+            "layout": "visual-category-panels",
+            "content_requirements": [
+              "lista de serviços reais",
+              "descrições e limites do escopo",
+              "canal de consulta/agendamento"
+            ],
+            "composition_prompt": "Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Usar painéis com mídia pertinente e títulos curtos, conduzindo à oferta detalhada. Contexto do segmento: avaliação e procedimentos estéticos confirmados.",
+            "motion": {
+              "pattern": "once-per-section-reveal",
+              "purpose": "Revelar o contêiner visual uma vez com opacidade e até 8px em 240ms; manter todos os links ativos.",
+              "prompt": "Revelar o contêiner visual uma vez com opacidade e até 8px em 240ms; manter todos os links ativos.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 240,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Serviços. Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Usar painéis com mídia pertinente e títulos curtos, conduzindo à oferta detalhada. Contexto do segmento: avaliação e procedimentos estéticos confirmados. Movimento: Revelar o contêiner visual uma vez com opacidade e até 8px em 240ms; manter todos os links ativos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+            "order": 2,
+            "review_id": "clinica-de-estetica/v1/services"
+          },
+          {
+            "id": "team",
+            "type": "team",
+            "title": "Equipe",
+            "requirement": "conditional",
+            "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+            "purpose": "Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "layout": "portrait-and-editorial-copy",
+            "content_requirements": [
+              "nomes e funções publicados",
+              "retratos autorizados",
+              "qualificações somente se verificadas"
+            ],
+            "composition_prompt": "Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "motion": {
+              "pattern": "image-reveal",
+              "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+              "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 240,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Equipe. Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "order": 3,
+            "review_id": "clinica-de-estetica/v1/team"
+          },
+          {
+            "id": "approach",
+            "type": "approach",
+            "title": "Abordagem e cuidado",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Apresentar abordagem e cuidado de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "layout": "portrait-and-editorial-copy",
+            "content_requirements": [
+              "abordagem descrita pelo profissional",
+              "limites e modalidades de atendimento"
+            ],
+            "composition_prompt": "Apresentar abordagem e cuidado de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "motion": {
+              "pattern": "image-reveal",
+              "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+              "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 240,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Abordagem e cuidado. Apresentar abordagem e cuidado de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "order": 4,
+            "review_id": "clinica-de-estetica/v1/approach"
+          },
+          {
+            "id": "experience",
+            "type": "experience",
+            "title": "Ambiente e experiência",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Apresentar ambiente e experiência relacionado a avaliação e procedimentos estéticos confirmados de clínica de estética, usando detalhes reais, imagens nítidas e legendas com contexto. Alternar imagem ampla e texto curto; não repetir uma hero em cada seção.",
+            "layout": "immersive-image-story",
+            "content_requirements": [
+              "ambiente ou experiência comprovados",
+              "mídias autorizadas",
+              "informações práticas"
+            ],
+            "composition_prompt": "Apresentar ambiente e experiência relacionado a avaliação e procedimentos estéticos confirmados de clínica de estética, usando detalhes reais, imagens nítidas e legendas com contexto. Alternar imagem ampla e texto curto; não repetir uma hero em cada seção.",
+            "motion": {
+              "pattern": "once-per-image-reveal",
+              "purpose": "Revelar um bloco de mídia por vez, uma única vez por visita, com opacidade e até 8px em 240ms.",
+              "prompt": "Revelar um bloco de mídia por vez, uma única vez por visita, com opacidade e até 8px em 240ms. Sem parallax contínuo nem loops adicionais ao vídeo da hero.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 240,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Ambiente e experiência. Apresentar ambiente e experiência relacionado a avaliação e procedimentos estéticos confirmados de clínica de estética, usando detalhes reais, imagens nítidas e legendas com contexto. Alternar imagem ampla e texto curto; não repetir uma hero em cada seção. Movimento: Revelar um bloco de mídia por vez, uma única vez por visita, com opacidade e até 8px em 240ms. Sem parallax contínuo nem loops adicionais ao vídeo da hero. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+            "order": 5,
+            "review_id": "clinica-de-estetica/v1/experience"
+          },
+          {
+            "id": "faq",
+            "type": "faq",
+            "title": "Perguntas frequentes",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+            "layout": "native-accordion",
+            "content_requirements": [
+              "dúvidas pertinentes",
+              "respostas confirmadas sobre a operação"
+            ],
+            "composition_prompt": "Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+            "motion": {
+              "pattern": "native-accordion",
+              "purpose": "Usar details/summary acessíveis, com expansão imediata e estado claro.",
+              "prompt": "Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Perguntas frequentes. Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta. Movimento: Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+            "order": 6,
+            "review_id": "clinica-de-estetica/v1/faq"
+          },
+          {
+            "id": "contact",
+            "type": "contact",
+            "title": "Contato e próximo passo",
+            "requirement": "required",
+            "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+            "purpose": "Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+            "layout": "contact-action-panel",
+            "content_requirements": [
+              "canais comerciais publicados/validados",
+              "endereço e horários quando disponíveis",
+              "destino da ação principal"
+            ],
+            "composition_prompt": "Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+            "motion": {
+              "pattern": "button-press",
+              "purpose": "Dar feedback de pressão somente no botão acionado: scale .",
+              "prompt": "Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Contato e próximo passo. Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso. Movimento: Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+            "order": 7,
+            "review_id": "clinica-de-estetica/v1/contact"
+          }
+        ]
+      },
+      {
+        "id": "v2",
+        "name": "Atendimento claro",
+        "strategy": "conversion",
+        "objective": "Reduzir dúvidas práticas e encurtar o caminho até a ação principal.",
+        "suggested_when": "O visitante precisa escolher uma oferta e entrar em contato rapidamente, com pouca informação dispersa.",
+        "main_cta": {
+          "label": "Solicitar avaliação",
+          "target": "Vincular a um destino confirmado de agendamento, pedido, catálogo ou contato; nunca inventar uma URL."
+        },
+        "sections": [
+          {
+            "id": "hero",
+            "type": "hero",
+            "title": "Hero / abertura",
+            "requirement": "required",
+            "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+            "purpose": "Criar hero de duas áreas para clínica de estética: à esquerda, oferta clara de avaliação e procedimentos estéticos confirmados, informação prática essencial e CTA “Solicitar avaliação”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página.",
+            "layout": "split-hero-direct-action",
+            "content_requirements": [
+              "proposta central confirmada",
+              "CTA com destino real",
+              "mídia adequada ao enquadramento e com origem/licença registrada"
+            ],
+            "composition_prompt": "Criar hero de duas áreas para clínica de estética: à esquerda, oferta clara de avaliação e procedimentos estéticos confirmados, informação prática essencial e CTA “Solicitar avaliação”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página.",
+            "motion": {
+              "pattern": "button-press",
+              "purpose": "Aplicar feedback de pressão nos botões (scale .",
+              "prompt": "Aplicar feedback de pressão nos botões (scale .97 em 100ms, retorno em 160ms), somente para interação por ponteiro/toque; texto e navegação surgem sem atraso.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Hero / abertura. Criar hero de duas áreas para clínica de estética: à esquerda, oferta clara de avaliação e procedimentos estéticos confirmados, informação prática essencial e CTA “Solicitar avaliação”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página. Movimento: Aplicar feedback de pressão nos botões (scale .97 em 100ms, retorno em 160ms), somente para interação por ponteiro/toque; texto e navegação surgem sem atraso. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+            "order": 1,
+            "review_id": "clinica-de-estetica/v2/hero"
+          },
+          {
+            "id": "services",
+            "type": "services",
+            "title": "Serviços",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Apresentar as opções pela necessidade do visitante, com descrição, escopo e próximo passo por item. Contexto do segmento: avaliação e procedimentos estéticos confirmados.",
+            "layout": "need-based-service-list",
+            "content_requirements": [
+              "lista de serviços reais",
+              "descrições e limites do escopo",
+              "canal de consulta/agendamento"
+            ],
+            "composition_prompt": "Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Apresentar as opções pela necessidade do visitante, com descrição, escopo e próximo passo por item. Contexto do segmento: avaliação e procedimentos estéticos confirmados.",
+            "motion": {
+              "pattern": "instant-disclosure",
+              "purpose": "Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura.",
+              "prompt": "Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura. Feedback de botão em até 160ms.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Serviços. Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Apresentar as opções pela necessidade do visitante, com descrição, escopo e próximo passo por item. Contexto do segmento: avaliação e procedimentos estéticos confirmados. Movimento: Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura. Feedback de botão em até 160ms. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+            "order": 2,
+            "review_id": "clinica-de-estetica/v2/services"
+          },
+          {
+            "id": "process",
+            "type": "process",
+            "title": "Como funciona",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Explicar o caminho real para solicitar avaliação em clínica de estética: o que informar, como a empresa responde e o próximo passo. Ajustar o número de etapas ao processo real; não prometer confirmação, prazo ou execução automática sem integração.",
+            "layout": "three-step-direct-process",
+            "content_requirements": [
+              "etapas reais de atendimento",
+              "o que o visitante precisa informar",
+              "próximo passo confirmado"
+            ],
+            "composition_prompt": "Explicar o caminho real para solicitar avaliação em clínica de estética: o que informar, como a empresa responde e o próximo passo. Ajustar o número de etapas ao processo real; não prometer confirmação, prazo ou execução automática sem integração.",
+            "motion": {
+              "pattern": "static-process",
+              "purpose": "Manter etapas e prazos estáticos.",
+              "prompt": "Manter etapas e prazos estáticos. Botões podem ter feedback de pressão; não fazer o usuário aguardar uma sequência para acessar contato.",
+              "tools": [
+                "HTML / CSS"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem processo detalhado: mostrar apenas contato e informações necessárias, sem fabricar etapas.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Como funciona. Explicar o caminho real para solicitar avaliação em clínica de estética: o que informar, como a empresa responde e o próximo passo. Ajustar o número de etapas ao processo real; não prometer confirmação, prazo ou execução automática sem integração. Movimento: Manter etapas e prazos estáticos. Botões podem ter feedback de pressão; não fazer o usuário aguardar uma sequência para acessar contato. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem processo detalhado: mostrar apenas contato e informações necessárias, sem fabricar etapas.",
+            "order": 3,
+            "review_id": "clinica-de-estetica/v2/process"
+          },
+          {
+            "id": "team",
+            "type": "team",
+            "title": "Equipe",
+            "requirement": "conditional",
+            "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+            "purpose": "Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Dar prioridade a nomes, funções, modo de atendimento e informação que ajude a decidir. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "layout": "compact-trust-block",
+            "content_requirements": [
+              "nomes e funções publicados",
+              "retratos autorizados",
+              "qualificações somente se verificadas"
+            ],
+            "composition_prompt": "Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Dar prioridade a nomes, funções, modo de atendimento e informação que ajude a decidir. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "motion": {
+              "pattern": "static-information",
+              "purpose": "Manter dados profissionais e informações de atendimento estáticos; nenhum carrossel automático de equipe.",
+              "prompt": "Manter dados profissionais e informações de atendimento estáticos; nenhum carrossel automático de equipe.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Equipe. Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Dar prioridade a nomes, funções, modo de atendimento e informação que ajude a decidir. Sem inventar história, formação, certificações, anos de atuação ou abordagem. Movimento: Manter dados profissionais e informações de atendimento estáticos; nenhum carrossel automático de equipe. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "order": 4,
+            "review_id": "clinica-de-estetica/v2/team"
+          },
+          {
+            "id": "location",
+            "type": "location",
+            "title": "Localização",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Apresentar localização de clínica de estética com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a avaliação e procedimentos estéticos confirmados, sem inventar raio de atendimento, horário, frete ou prazo.",
+            "layout": "map-and-practical-information",
+            "content_requirements": [
+              "endereço correto da unidade",
+              "mapa/rota real",
+              "horários confirmados"
+            ],
+            "composition_prompt": "Apresentar localização de clínica de estética com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a avaliação e procedimentos estéticos confirmados, sem inventar raio de atendimento, horário, frete ou prazo.",
+            "motion": {
+              "pattern": "static-practical-information",
+              "purpose": "Manter mapa, endereço, área e condições estáticos e copiáveis.",
+              "prompt": "Manter mapa, endereço, área e condições estáticos e copiáveis. Animação apenas no feedback de um botão acionado; não deslocar pinos ou números por decoração.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem endereço/região confirmados: não mostrar mapa fictício; disponibilizar canal real para consulta.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Localização. Apresentar localização de clínica de estética com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a avaliação e procedimentos estéticos confirmados, sem inventar raio de atendimento, horário, frete ou prazo. Movimento: Manter mapa, endereço, área e condições estáticos e copiáveis. Animação apenas no feedback de um botão acionado; não deslocar pinos ou números por decoração. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem endereço/região confirmados: não mostrar mapa fictício; disponibilizar canal real para consulta.",
+            "order": 5,
+            "review_id": "clinica-de-estetica/v2/location"
+          },
+          {
+            "id": "faq",
+            "type": "faq",
+            "title": "Perguntas frequentes",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+            "layout": "native-accordion",
+            "content_requirements": [
+              "dúvidas pertinentes",
+              "respostas confirmadas sobre a operação"
+            ],
+            "composition_prompt": "Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+            "motion": {
+              "pattern": "native-accordion",
+              "purpose": "Usar details/summary acessíveis, com expansão imediata e estado claro.",
+              "prompt": "Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Perguntas frequentes. Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta. Movimento: Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+            "order": 6,
+            "review_id": "clinica-de-estetica/v2/faq"
+          },
+          {
+            "id": "contact",
+            "type": "contact",
+            "title": "Contato e próximo passo",
+            "requirement": "required",
+            "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+            "purpose": "Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+            "layout": "direct-contact-with-mobile-action",
+            "content_requirements": [
+              "canais comerciais publicados/validados",
+              "endereço e horários quando disponíveis",
+              "destino da ação principal"
+            ],
+            "composition_prompt": "Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+            "motion": {
+              "pattern": "button-feedback-and-sticky-action",
+              "purpose": "No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area.",
+              "prompt": "No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area. Botão com scale .97 em 100ms e retorno em 160ms; sem pulsação infinita.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Contato e próximo passo. Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso. Movimento: No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area. Botão com scale .97 em 100ms e retorno em 160ms; sem pulsação infinita. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+            "order": 7,
+            "review_id": "clinica-de-estetica/v2/contact"
+          }
+        ]
+      },
+      {
+        "id": "v3",
+        "name": "Informação e especialidades",
+        "strategy": "exploration",
+        "objective": "Permitir explorar a oferta com contexto, autoria e profundidade editorial.",
+        "suggested_when": "Há variedade de ofertas ou trabalhos e conteúdo suficiente para exploração com contexto.",
+        "main_cta": {
+          "label": "Solicitar avaliação",
+          "target": "Vincular a um destino confirmado de agendamento, pedido, catálogo ou contato; nunca inventar uma URL."
+        },
+        "sections": [
+          {
+            "id": "hero",
+            "type": "hero",
+            "title": "Hero / abertura",
+            "requirement": "required",
+            "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+            "purpose": "Criar abertura editorial para clínica de estética, com título específico, fotografia autorizada e índice de exploração por procedimentos, indicação e cuidados apresentados pela equipe. Evitar vídeo automático; usar composição assimétrica e continuidade com a próxima seção. Manter CTA “Solicitar avaliação” acessível.",
+            "layout": "editorial-photo-and-index",
+            "content_requirements": [
+              "proposta central confirmada",
+              "CTA com destino real",
+              "mídia adequada ao enquadramento e com origem/licença registrada"
+            ],
+            "composition_prompt": "Criar abertura editorial para clínica de estética, com título específico, fotografia autorizada e índice de exploração por procedimentos, indicação e cuidados apresentados pela equipe. Evitar vídeo automático; usar composição assimétrica e continuidade com a próxima seção. Manter CTA “Solicitar avaliação” acessível.",
+            "motion": {
+              "pattern": "editorial-entry",
+              "purpose": "Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms.",
+              "prompt": "Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms. Não animar separadamente cada palavra, nem atrasar links do índice.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 240,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Hero / abertura. Criar abertura editorial para clínica de estética, com título específico, fotografia autorizada e índice de exploração por procedimentos, indicação e cuidados apresentados pela equipe. Evitar vídeo automático; usar composição assimétrica e continuidade com a próxima seção. Manter CTA “Solicitar avaliação” acessível. Movimento: Introduzir apenas a imagem ou o bloco editorial uma vez, com opacidade e deslocamento de 8px em 240ms. Não animar separadamente cada palavra, nem atrasar links do índice. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+            "order": 1,
+            "review_id": "clinica-de-estetica/v3/hero"
+          },
+          {
+            "id": "approach",
+            "type": "approach",
+            "title": "Abordagem e cuidado",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Apresentar abordagem e cuidado de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "layout": "portrait-and-editorial-copy",
+            "content_requirements": [
+              "abordagem descrita pelo profissional",
+              "limites e modalidades de atendimento"
+            ],
+            "composition_prompt": "Apresentar abordagem e cuidado de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "motion": {
+              "pattern": "image-reveal",
+              "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+              "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 240,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Abordagem e cuidado. Apresentar abordagem e cuidado de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "order": 2,
+            "review_id": "clinica-de-estetica/v3/approach"
+          },
+          {
+            "id": "services",
+            "type": "services",
+            "title": "Serviços",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Criar índice editorial com categorias e ligação direta às páginas ou blocos correspondentes. Contexto do segmento: avaliação e procedimentos estéticos confirmados.",
+            "layout": "editorial-category-index",
+            "content_requirements": [
+              "lista de serviços reais",
+              "descrições e limites do escopo",
+              "canal de consulta/agendamento"
+            ],
+            "composition_prompt": "Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Criar índice editorial com categorias e ligação direta às páginas ou blocos correspondentes. Contexto do segmento: avaliação e procedimentos estéticos confirmados.",
+            "motion": {
+              "pattern": "instant-disclosure",
+              "purpose": "Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura.",
+              "prompt": "Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura. Feedback de botão em até 160ms.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Serviços. Organizar a oferta de clínica de estética por procedimentos, indicação e cuidados apresentados pela equipe, usando somente categorias confirmadas. Criar índice editorial com categorias e ligação direta às páginas ou blocos correspondentes. Contexto do segmento: avaliação e procedimentos estéticos confirmados. Movimento: Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura. Feedback de botão em até 160ms. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+            "order": 3,
+            "review_id": "clinica-de-estetica/v3/services"
+          },
+          {
+            "id": "team",
+            "type": "team",
+            "title": "Equipe",
+            "requirement": "conditional",
+            "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+            "purpose": "Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "layout": "portrait-and-editorial-copy",
+            "content_requirements": [
+              "nomes e funções publicados",
+              "retratos autorizados",
+              "qualificações somente se verificadas"
+            ],
+            "composition_prompt": "Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+            "motion": {
+              "pattern": "image-reveal",
+              "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+              "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 240,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Equipe. Apresentar equipe de clínica de estética em texto factual e retratos/imagens autorizados, relacionados a avaliação e procedimentos estéticos confirmados. Usar sequência editorial de texto e imagem, permitindo aprofundar sem exagerar no volume. Sem inventar história, formação, certificações, anos de atuação ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+            "order": 4,
+            "review_id": "clinica-de-estetica/v3/team"
+          },
+          {
+            "id": "guides",
+            "type": "guides",
+            "title": "Conteúdo e orientações",
+            "requirement": "conditional",
+            "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+            "purpose": "Exibir conteúdos úteis sobre avaliação e procedimentos estéticos confirmados de clínica de estética, com autoria e data quando disponíveis. Organizar por dúvidas e contexto de decisão. Criar somente páginas com conteúdo real suficiente; não publicar textos genéricos em massa como se fossem orientação assinada pela empresa.",
+            "layout": "editorial-resource-list",
+            "content_requirements": [
+              "conteúdo produzido ou revisado pela empresa",
+              "autoria e data",
+              "links disponíveis"
+            ],
+            "composition_prompt": "Exibir conteúdos úteis sobre avaliação e procedimentos estéticos confirmados de clínica de estética, com autoria e data quando disponíveis. Organizar por dúvidas e contexto de decisão. Criar somente páginas com conteúdo real suficiente; não publicar textos genéricos em massa como se fossem orientação assinada pela empresa.",
+            "motion": {
+              "pattern": "static-resource-index",
+              "purpose": "Manter títulos e resumos estáticos; filtros instantâneos e feedback discreto de hover/foco.",
+              "prompt": "Manter títulos e resumos estáticos; filtros instantâneos e feedback discreto de hover/foco. Não animar linhas de texto ou reordenar artigos enquanto a pessoa lê.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem conteúdo revisado ou publicado pela empresa: omitir a seção na primeira versão.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Conteúdo e orientações. Exibir conteúdos úteis sobre avaliação e procedimentos estéticos confirmados de clínica de estética, com autoria e data quando disponíveis. Organizar por dúvidas e contexto de decisão. Criar somente páginas com conteúdo real suficiente; não publicar textos genéricos em massa como se fossem orientação assinada pela empresa. Movimento: Manter títulos e resumos estáticos; filtros instantâneos e feedback discreto de hover/foco. Não animar linhas de texto ou reordenar artigos enquanto a pessoa lê. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem conteúdo revisado ou publicado pela empresa: omitir a seção na primeira versão.",
+            "order": 5,
+            "review_id": "clinica-de-estetica/v3/guides"
+          },
+          {
+            "id": "faq",
+            "type": "faq",
+            "title": "Perguntas frequentes",
+            "requirement": "recommended",
+            "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+            "purpose": "Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+            "layout": "native-accordion",
+            "content_requirements": [
+              "dúvidas pertinentes",
+              "respostas confirmadas sobre a operação"
+            ],
+            "composition_prompt": "Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+            "motion": {
+              "pattern": "native-accordion",
+              "purpose": "Usar details/summary acessíveis, com expansão imediata e estado claro.",
+              "prompt": "Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Perguntas frequentes. Responder dúvidas práticas antes de solicitar avaliação em clínica de estética, principalmente sobre procedimentos, indicação e cuidados apresentados pela equipe. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta. Movimento: Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+            "order": 6,
+            "review_id": "clinica-de-estetica/v3/faq"
+          },
+          {
+            "id": "contact",
+            "type": "contact",
+            "title": "Contato e próximo passo",
+            "requirement": "required",
+            "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+            "purpose": "Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+            "layout": "contact-action-panel",
+            "content_requirements": [
+              "canais comerciais publicados/validados",
+              "endereço e horários quando disponíveis",
+              "destino da ação principal"
+            ],
+            "composition_prompt": "Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+            "motion": {
+              "pattern": "button-press",
+              "purpose": "Dar feedback de pressão somente no botão acionado: scale .",
+              "prompt": "Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção.",
+              "tools": [
+                "CSS / HTML nativo"
+              ],
+              "parameters": {
+                "duration_ms": 160,
+                "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+                "autoplay": false,
+                "loop": false
+              },
+              "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+              "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+            },
+            "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+            "implementation_prompt": "Segmento: Clínica de estética. Seção: Contato e próximo passo. Encerrar o percurso de clínica de estética com o CTA “Solicitar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso. Movimento: Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+            "order": 7,
+            "review_id": "clinica-de-estetica/v3/contact"
+          }
+        ]
+      }
+    ]
+  },
+  "version": "v1",
+  "reason": "Visual treatment discovery with verified published price catalogue and direct contact. Reference owns measured structure; recipe only supports editorial content.",
+  "sections": [
+    {
+      "id": "intro",
+      "desktop_height": "200vh",
+      "mobile_height": "300vh",
+      "layout": "Sticky viewport, seven-column desktop grid; initial photos at columns1-2,5 and3-4, rows1/3. After scroll, columns7,3-4,5-6,4 in rows1/1/2/3. Mobile asymmetric60/40 arrangement.",
+      "evidence": "stages.json and desktop/mobile stage screenshots",
+      "motion": "Framer Motion shared layout, spring bounce0.2 duration0.4. Initial copy fade400ms linear, delays1500/1700/1900ms. Measured desktop stage changes by500px; mobile between844 and1266px. Exact trigger estimated30%/125% viewport respectively."
+    },
+    {
+      "id": "team",
+      "desktop_y": 2001,
+      "mobile_y": 2533,
+      "layout": "Headerlabel in left two of seven columns, right three-column copy; three340px portrait cards with stepped vertical placements.",
+      "adaptation": "Three service families replace unverified personnel. Four catalogue groups/20 prices follow, extending height to preserve commercial content."
+    },
+    {
+      "id": "art",
+      "desktop_y": 3289,
+      "layout": "Asymmetric two adjacent square images, third offset right below; seven-page mobile gallery.",
+      "adaptation": "Three deliberate native Instagram video triggers replace art exhibition. Mobile stacks three to expose each actual video; source carousel omitted because only three relevant public full videos."
+    },
+    {
+      "id": "footer",
+      "desktop_y": 4842,
+      "desktop_height": 1000,
+      "layout": "Full viewport contact area, large left copy and right contact column.",
+      "adaptation": "Direct WhatsApp/tel/map links replace unsupported contact form."
+    }
+  ],
+  "media_rules": "Independent licensed photographs labelled illustrative, native official business videos on deliberate interaction. No own research photos redistributed.",
+  "scope": "T0"
+}

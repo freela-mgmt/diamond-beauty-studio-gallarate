@@ -1,0 +1,5 @@
+# Motion plan
+
+Emil/animate assessment: shared photo layout needs spatial consistency; retain measured source400ms spring,bounce0.2 via Motion adapter. Three one-time opacity copy entrances use source400ms linear,1500/1700/1900ms delays. Native browser sticky positioning retains source global sequence. No continuous decorative loops. Scroll opacity is a documented direct progress deviation from source spring; no arbitrary extra effects.
+
+After first layout, find-animation-opportunities: gallery selection already opens a deliberate modal; catalogue price rows and direct contact must remain static. No 3D need. Reduced-motion live changes and manual pause stop current handles and suppress transitions. Pointer hovers are opacity only; keyboard focus remains immediate. Escape closes native video dialog and mobile menu; menu focus trap and restored body scrolling. Live preference also restores child text opacity so early delayed entrances cannot leave hidden text. SDK imported only in infra with domain port and factory shift infra.motion.provider=motion; duration/bounce in validated config.

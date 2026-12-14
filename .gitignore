@@ -1,0 +1,29 @@
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+.env*
+!.env.example
+*.log
+
+# Local research and review evidence, never part of public source delivery.
+design-assets/reference-engineering/
+design-assets/*-full.png
+design-assets/*-hero.png
+design-assets/desktop-*.png
+design-assets/mobile-*.png
+design-assets/tablet-*.png
+design-assets/review-recordings/
+design-assets/browser-review.json
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.DS_Store
+
+# Reference evidence stays local; no original reference media in public repository
+design-assets/reference-engineering/evidence/
+design-assets/reference-engineering/*.html
+design-assets/reference-engineering/*.css
+design-assets/reference-engineering/main.js

@@ -1,0 +1,14 @@
+@font-face{font-family:'Archivo';font-style:normal;font-weight:300;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/archivo-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:400;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/archivo-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:500;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/archivo-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:600;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/archivo-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/archivo-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/space-grotesk-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/space-grotesk-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/space-grotesk-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/space-grotesk-300-normal.woff2') format('woff2');}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url('/diamond-beauty-studio-gallarate/docs/fonts/space-grotesk-300-normal.woff2') format('woff2');}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base{html{@apply scroll-auto;}body{@apply m-0 bg-paper font-body text-micro text-ink antialiased;}h1,h2,h3,p{@apply m-0;}h1,h2,h3{@apply font-display;}button,a{@apply cursor-pointer;}a:focus-visible,button:focus-visible{@apply outline outline-2 outline-offset-4 outline-ring;}::selection{@apply bg-accent text-on-accent;}}

@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "title": "Diamond Beauty Studio | Mani, piedi, ciglia e sopracciglia a Gallarate",
+    "description": "Manicure, pedicure, extension ciglia e sopracciglia a Gallarate. Il listino pubblicato, i video del centro e il contatto WhatsApp."
+  },
+  "brand": {
+    "name": "Diamond",
+    "fullName": "Diamond Beauty Studio",
+    "descriptor": "Beauty Studio",
+    "phone": "+393662532287",
+    "phoneLabel": "+39 366 253 2287",
+    "address": "Via Postporta 3",
+    "city": "21013 Gallarate (VA)",
+    "instagram": "https://www.instagram.com/diamond_gallarate/",
+    "whatsapp": "https://wa.me/393662532287",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Diamond+Beauty+Studio+Via+Postporta+3+Gallarate"
+  },
+  "nav": {
+    "catalog": "Listino",
+    "work": "Lavori",
+    "contact": "Info",
+    "book": "Scrivici",
+    "menu": "Menu",
+    "close": "Chiudi",
+    "top": "Su ↑"
+  },
+  "intro": {
+    "eyebrow": "MANICURE, PEDICURE, CIGLIA E SOPRACCIGLIA\nA GALLARATE, IN VIA POSTPORTA 3",
+    "title": "PICCOLI DETTAGLI. IL TUO STILE.",
+    "text": "Dalle unghie allo sguardo: scegli il trattamento, consulta il listino e scrivici per concordare il tuo appuntamento."
+  },
+  "catalog": {
+    "title": "Mani, piedi e sguardo.\nIl listino, a portata di mano.",
+    "label": "/ SERVIZI E PREZZI",
+    "note": "Listino pubblicato il 17 settembre 2026. Conferma prezzo e disponibilità con il centro. I valori con + indicano un supplemento.",
+    "source": "Vedi il listino originale ↗",
+    "url": "https://www.instagram.com/diamond_gallarate/p/DdYhVT5kTmE/",
+    "groups": [
+      {
+        "title": "Mani",
+        "items": [
+          {
+            "name": "Ricostruzione unghie",
+            "amount": 60,
+            "price_kind": "fixed",
+            "display_price": "60 €"
+          },
+          {
+            "name": "Ritocco gel",
+            "amount": 45,
+            "price_kind": "fixed",
+            "display_price": "45 €"
+          },
+          {
+            "name": "Ritocco extra lunghe",
+            "amount": 55,
+            "price_kind": "fixed",
+            "display_price": "55 €"
+          },
+          {
+            "name": "Semipermanente rinforzato",
+            "amount": 40,
+            "price_kind": "fixed",
+            "display_price": "40 €"
+          },
+          {
+            "name": "Semipermanente",
+            "amount": 35,
+            "price_kind": "fixed",
+            "display_price": "35 €"
+          },
+          {
+            "name": "Manicure curativa",
+            "amount": 20,
+            "price_kind": "fixed",
+            "display_price": "20 €"
+          },
+          {
+            "name": "French/Disegno",
+            "amount": 5,
+            "price_kind": "supplement",
+            "display_price": "+5 €"
+          },
+          {
+            "name": "Ricostruzione unghia singola",
+            "amount": 5,
+            "price_kind": "fixed",
+            "display_price": "5 €"
+          }
+        ]
+      },
+      {
+        "title": "Piedi",
+        "items": [
+          {
+            "name": "Pedicure curativa",
+            "amount": 30,
+            "price_kind": "fixed",
+            "display_price": "30 €"
+          },
+          {
+            "name": "Pedicure semipermanente",
+            "amount": 40,
+            "price_kind": "fixed",
+            "display_price": "40 €"
+          },
+          {
+            "name": "Rimozione gel/semipermanente mani/piedi",
+            "amount": 10,
+            "price_kind": "fixed",
+            "display_price": "10 €"
+          }
+        ]
+      },
+      {
+        "title": "Ciglia",
+        "items": [
+          {
+            "name": "Extension ciglia",
+            "amount": 70,
+            "price_kind": "fixed",
+            "display_price": "70 €"
+          },
+          {
+            "name": "Mega volume",
+            "amount": 80,
+            "price_kind": "fixed",
+            "display_price": "80 €"
+          },
+          {
+            "name": "Ritocco",
+            "amount": 50,
+            "price_kind": "fixed",
+            "display_price": "50 €"
+          },
+          {
+            "name": "Ciglia colorate/Brillantino",
+            "amount": 5,
+            "price_kind": "supplement",
+            "display_price": "+5 €"
+          },
+          {
+            "name": "Laminazione ciglia",
+            "amount": 50,
+            "price_kind": "fixed",
+            "display_price": "50 €"
+          },
+          {
+            "name": "Rimozione extension ciglia",
+            "amount": 10,
+            "price_kind": "fixed",
+            "display_price": "10 €"
+          }
+        ]
+      },
+      {
+        "title": "Sopracciglia",
+        "items": [
+          {
+            "name": "Laminazione + tinta",
+            "amount": 45,
+            "price_kind": "fixed",
+            "display_price": "45 €"
+          },
+          {
+            "name": "Tinta + modellazione",
+            "amount": 25,
+            "price_kind": "fixed",
+            "display_price": "25 €"
+          },
+          {
+            "name": "Correzione con pinzetta",
+            "amount": 15,
+            "price_kind": "fixed",
+            "display_price": "15 €"
+          }
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "title": "Mani",
+        "text": "Gel, semipermanente e manicure. Dal colore alla ricostruzione, scegli la tua proposta.",
+        "photo": "17010953"
+      },
+      {
+        "title": "Piedi",
+        "text": "Pedicure curativa e semipermanente. Consulta i prezzi e chiedi un appuntamento.",
+        "photo": "17056221"
+      },
+      {
+        "title": "Ciglia e sopracciglia",
+        "text": "Extension, laminazione, tinta e modellazione. I trattamenti dedicati allo sguardo.",
+        "photo": "32039798"
+      }
+    ]
+  },
+  "work": {
+    "label": "/ DAL PROFILO DEL CENTRO",
+    "title": "Dettagli in movimento.",
+    "text": "Tre video pubblicati da Diamond Beauty Studio sul proprio profilo Instagram.",
+    "play": "Guarda il video",
+    "close": "Chiudi il video",
+    "original": "Apri su Instagram ↗",
+    "loading": "Il video originale si carica da Instagram.",
+    "videos": [
+      {
+        "code": "Dg5GvrFIVJK",
+        "label": "Video del centro · @diamond_gallarate"
+      },
+      {
+        "code": "DgfKiDQI_iy",
+        "label": "Video del centro · @diamond_gallarate"
+      },
+      {
+        "code": "DfmZlpDRu-h",
+        "label": "Video del centro · @diamond_gallarate"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Il prossimo appuntamento\nparte da un messaggio.",
+    "text": "Dicci quale trattamento desideri e quando vorresti venire. Il centro confermerà disponibilità, durata e prezzo.",
+    "call": "Chiama",
+    "directions": "Indicazioni ↗",
+    "gift": "Cerchi un’idea regalo? Chiedi al centro informazioni sui buoni regalo.",
+    "notice": "Anteprima dimostrativa indipendente, non il sito ufficiale del centro. Nessuna prenotazione viene registrata su questa pagina.",
+    "credits": "Fotografie illustrative: Pexels, Andrea Mosti, PNW Production, Andreea Aron, Gabriel Puyén e abolfazl zarghami. Non rappresentano locali o lavori del centro. I video sono riprodotti dal profilo ufficiale Instagram."
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "illustrative": "Fotografie illustrative",
+    "supplement": "Supplemento",
+    "allPrices": "Tutti i prezzi",
+    "pause": "Riduci movimento",
+    "resume": "Riprendi movimento"
+  }
+}

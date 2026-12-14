@@ -1,0 +1,62 @@
+{
+  "id": "alice-hair-art",
+  "referenceCatalogId": "ref-98a9ac1db4d4",
+  "reference_url": "https://www.alicehairart.se/",
+  "blueprint": "research/reference-engineering/alice-hair-art-20261214/blueprint.json",
+  "composition_owner": "measured original website",
+  "palette_typography_owner": "actual UI/UX Pro Max query",
+  "patterns": [
+    {
+      "id": "intro",
+      "desktop_height": "200vh",
+      "mobile_height": "300vh",
+      "layout": "Sticky viewport, seven-column desktop grid; initial photos at columns1-2,5 and3-4, rows1/3. After scroll, columns7,3-4,5-6,4 in rows1/1/2/3. Mobile asymmetric60/40 arrangement.",
+      "evidence": "stages.json and desktop/mobile stage screenshots",
+      "motion": "Framer Motion shared layout, spring bounce0.2 duration0.4. Initial copy fade400ms linear, delays1500/1700/1900ms. Measured desktop stage changes by500px; mobile between844 and1266px. Exact trigger estimated30%/125% viewport respectively."
+    },
+    {
+      "id": "team",
+      "desktop_y": 2001,
+      "mobile_y": 2533,
+      "layout": "Headerlabel in left two of seven columns, right three-column copy; three340px portrait cards with stepped vertical placements.",
+      "adaptation": "Three service families replace unverified personnel. Four catalogue groups/20 prices follow, extending height to preserve commercial content."
+    },
+    {
+      "id": "art",
+      "desktop_y": 3289,
+      "layout": "Asymmetric two adjacent square images, third offset right below; seven-page mobile gallery.",
+      "adaptation": "Three deliberate native Instagram video triggers replace art exhibition. Mobile stacks three to expose each actual video; source carousel omitted because only three relevant public full videos."
+    },
+    {
+      "id": "footer",
+      "desktop_y": 4842,
+      "desktop_height": 1000,
+      "layout": "Full viewport contact area, large left copy and right contact column.",
+      "adaptation": "Direct WhatsApp/tel/map links replace unsupported contact form."
+    }
+  ],
+  "motion": {
+    "library": "Motion; SDK isolated in infra adapter",
+    "layout": {
+      "bounce": 0.2,
+      "duration": 0.4
+    },
+    "entrance": {
+      "duration": 0.4,
+      "delay": [
+        1.5,
+        1.7,
+        1.9
+      ],
+      "ease": "linear"
+    }
+  },
+  "documented_exceptions": [
+    "Price list extends staff section",
+    "Mobile work items exposed as three video cards instead of seven-art carousel",
+    "No unsupported form; direct contact only",
+    "Flat black mandated palette replaces proprietary paper texture",
+    "Scroll opacity mapped directly; spring spatial layout retained",
+    "Menu closes after navigation for usable mobile contact flow"
+  ]
+}

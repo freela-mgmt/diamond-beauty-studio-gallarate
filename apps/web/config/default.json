@@ -1,0 +1,20 @@
+{
+  "basePath": "/diamond-beauty-studio-gallarate",
+  "siteUrl": "https://freela-mgmt.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "it-IT"
+      }
+    },
+    "motion": {
+      "provider": "motion",
+      "duration": 0.4,
+      "bounce": 0.2
+    }
+  }
+}
